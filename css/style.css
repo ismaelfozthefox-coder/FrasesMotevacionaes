@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(214, 255, 154);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+
+
+
+.butaum {
+    width: 200px;
+    height: 50px;
+    align-self: center;
+    border-width: 2px;
+    border-radius: 5px;
+    border-color: green;
+    background-color: greenyellow;
+}
+
+.butaum:hover{
+    background-color: rgb(103, 236, 26);
+    cursor: pointer;
+}
+
+.eu {
+    text-align: center;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 50px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.frases{ 
+    background-color: chartreuse;
+    width: auto;
+    max-width: 450px;
+    height: auto;
+    align-self: center;
+    border-radius: 10px;
+    word-break: normal;
+}
+.frase{
+    margin: 20px;
+}
